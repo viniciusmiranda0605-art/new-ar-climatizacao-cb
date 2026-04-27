@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NewAR Climatização Automotiva</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #0b0b0b;
+    color: white;
+}
+
+/* HEADER */
+header {
+    background: black;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 3px solid #00aaff;
+}
+
+header h1 {
+    color: #00aaff;
+    margin: 0;
+}
+
+/* MENU */
+nav {
+    text-align: center;
+    padding: 10px;
+    background: #111;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #00aaff;
+}
+
+/* BANNER */
+.banner {
+    text-align: center;
+    padding: 50px 20px;
+    background: linear-gradient(to right, #000, #0a1a2a);
+}
+
+/* BOTÃO */
+.btn {
+    background: #00aaff;
+    color: white;
+    padding: 15px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    display: inline-block;
+    margin-top: 20px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+}
+
+/* SEÇÕES */
+.section {
+    padding: 40px 20px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+/* SERVIÇOS */
+.services {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #111;
+    padding: 20px;
+    border-left: 4px solid #00aaff;
+    border-radius: 5px;
+}
+
+/* FORM */
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 5px;
+    border: none;
+}
+
+/* AVALIAÇÕES */
+.review {
+    background: #111;
+    padding: 15px;
+    margin: 10px 0;
+    border-left: 4px solid #00aaff;
+    border-radius: 5px;
+}
+
+.stars {
+    color: gold;
+}
+
+/* WHATSAPP FLUTUANTE */
+.whatsapp-float {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #25D366;
+    color: white;
+    font-size: 24px;
+    padding: 15px;
+    border-radius: 50%;
+    text-align: center;
+    text-decoration: none;
+    box-shadow: 0 0 10px rgba(0,0,0,0.5);
+}
+
+/* FOOTER */
+footer {
+    background: black;
+    text-align: center;
+    padding: 20px;
+    border-top: 3px solid #00aaff;
+}
+
+iframe {
+    width: 100%;
+    border: 0;
+    height: 300px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>NewAR Climatização Automotiva</h1>
+    <p>Campo Belo - MG</p>
+</header>
+
+<nav>
+    <a href="#sobre">Sobre</a>
+    <a href="#servicos">Serviços</a>
+    <a href="#agendamento">Agendamento</a>
+    <a href="#avaliacoes">Avaliações</a>
+    <a href="#contato">Contato</a>
+</nav>
+
+<section class="banner">
+    <h2>Especialistas em Ar Condicionado Automotivo</h2>
+    <p>Conforto, eficiência e qualidade para seu veículo</p>
+
+    <a class="btn" href="https://wa.me/5535998310000" target="_blank">
+        Falar no WhatsApp
+    </a>
+</section>
+
+<section id="sobre" class="section">
+    <h2>Sobre Nós</h2>
+    <p>
+        Especialistas em instalação, manutenção e higienização de ar-condicionado automotivo.
+        Atendemos Campo Belo e região com qualidade e rapidez.
+    </p>
+</section>
+
+<section id="servicos" class="section">
+    <h2>Nossos Serviços</h2>
+
+    <div class="services">
+        <div class="card">Revisão do ar condicionado</div>
+        <div class="card">Carga de gás</div>
+        <div class="card">Higienização</div>
+        <div class="card">Troca de filtro</div>
+        <div class="card">Manutenção</div>
+        <div class="card">Peças e mangueiras</div>
+        <div class="card">Solda na tubulação</div>
+    </div>
+</section>
+
+<section id="agendamento" class="section">
+    <h2>Agende seu Serviço</h2>
+
+    <input type="text" id="nome" placeholder="Seu nome">
+
+    <select id="servico">
+        <option>Revisão do ar condicionado</option>
+        <option>Carga de gás</option>
+        <option>Higienização</option>
+        <option>Manutenção</option>
+        <option>Troca de filtro</option>
+    </select>
+
+    <input type="date" id="data">
+    <input type="time" id="hora">
+
+    <button class="btn" onclick="agendar()">Agendar pelo WhatsApp</button>
+</section>
+
+<section id="avaliacoes" class="section">
+    <h2>Avaliações no Google</h2>
+    <p><strong>⭐ 4.6 / 5</strong> (23 avaliações)</p>
+
+    <div class="review">
+        <div class="stars">★★★★★</div>
+        "Ótimo profissional, muito honesto!"
+    </div>
+
+    <div class="review">
+        <div class="stars">★★★★★</div>
+        "Ar condicionado gelando demais!"
+    </div>
+
+    <div class="review">
+        <div class="stars">★★★★★</div>
+        "Atendimento excelente, preço justo."
+    </div>
+</section>
+
+<section class="section">
+    <h2>Instagram</h2>
+
+    <a class="btn" href="https://instagram.com/newar_campo_belo" target="_blank">
+        @newar_campo_belo
+    </a>
+
+    <br><br>
+
+    <iframe src="https://www.instagram.com/newar_campo_belo/embed"></iframe>
+</section>
+
+<section id="contato" class="section">
+    <h2>Contato</h2>
+    <p>(35) 99831-0000</p>
+    <p>Rua Ozani Braz de Faria, 425 - Campo Belo - MG</p>
+
+    <iframe src="https://maps.google.com/maps?q=Rua%20Ozani%20Braz%20de%20Faria,%20425%20Campo%20Belo%20MG&output=embed"></iframe>
+</section>
+
+<footer>
+    <p>© 2026 NewAR Climatização Automotiva</p>
+</footer>
+
+<!-- BOTÃO FLUTUANTE -->
+<a href="https://wa.me/5535998310000" class="whatsapp-float" target="_blank">
+    💬
+</a>
+
+<script>
+function agendar() {
+    let nome = document.getElementById("nome").value;
+    let servico = document.getElementById("servico").value;
+    let data = document.getElementById("data").value;
+    let hora = document.getElementById("hora").value;
+
+    if (!nome || !data || !hora) {
+        alert("Preencha todos os campos!");
+        return;
+    }
+
+    let mensagem = `Olá, gostaria de agendar:%0A
+Nome: ${nome}%0A
+Serviço: ${servico}%0A
+Data: ${data}%0A
+Hora: ${hora}`;
+
+    window.open(`https://wa.me/5535998310000?text=${mensagem}`, "_blank");
+}
+</script>
+
+</body>
+</html>
